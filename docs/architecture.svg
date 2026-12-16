@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="607" height="515" viewBox="0 0 607 515" role="img" aria-labelledby="title description">
+  <title id="title">How perplexity changes a t-SNE plot · Architecture and data flow</title>
+  <desc id="description">dataset.py 10-D ground truth → TSNE sweep perplexity 2..100. TSNE sweep perplexity 2..100 → metrics.py spread / distance / trustworthiness. metrics.py spread / distance / trustworthiness → metric table stdout. TSNE sweep perplexity 2..100 → tsne_perplexity_grid.png.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-bars" class="glyph"><path d="M7 5v36h36M15 32v-9m11 9V9m11 23V17" stroke-width="4"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+  </defs>
+  <rect x="1" y="1" width="605" height="513" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M264,76.33 C264,85.97 264,96.51 264,106.72" class="edge-bg"/><path d="M264,76.33 C264,85.97 264,96.51 264,106.72" class="edge"/><polygon class="arrow" points="267.61,106.58 264,116.88 260.4,106.58"/></g>
+    <g class="gray"><path d="M222.45,197.4 C210.37,208.28 196.87,220.42 183.72,232.26" class="edge-bg"/><path d="M222.45,197.4 C210.37,208.28 196.87,220.42 183.72,232.26" class="edge"/><polygon class="arrow" points="186.27,234.81 176.21,239.02 181.45,229.45"/></g>
+    <g class="gray"><path d="M119,341.47 C119,351.29 119,361.63 119,371.53" class="edge-bg"/><path d="M119,341.47 C119,351.29 119,361.63 119,371.53" class="edge"/><polygon class="arrow" points="122.61,371.36 119,381.66 115.4,371.36"/></g>
+    <g class="gray"><path d="M305.84,197.4 C323.45,213.14 344.04,231.54 362.24,247.81" class="edge-bg"/><path d="M305.84,197.4 C323.45,213.14 344.04,231.54 362.24,247.81" class="edge"/><polygon class="arrow" points="364.43,244.94 369.7,254.49 359.62,250.31"/></g>
+    <g class="ink"><rect class="node" x="147" y="0" width="234" height="76" rx="14"/><circle class="well" cx="178" cy="38" r="20"/><use xlink:href="#i-grid" transform="translate(164.8,24.8) scale(.55)"/><text x="285" y="32.5" class="main">dataset.py</text><text x="285" y="55.5" class="sub">10-D ground truth</text></g>
+    <g class="green"><rect class="node" x="155.5" y="121.01" width="217" height="76" rx="14"/><circle class="well" cx="186.5" cy="159.01" r="20"/><use xlink:href="#i-bars" transform="translate(173.3,145.81) scale(.55)"/><text x="285" y="153.51" class="main">TSNE sweep</text><text x="285" y="176.51" class="sub">perplexity 2..100</text></g>
+    <g class="green"><rect class="node" x="0" y="242.01" width="238" height="99" rx="14"/><circle class="well" cx="31" cy="291.51" r="20"/><use xlink:href="#i-bars" transform="translate(17.8,278.31) scale(.55)"/><text x="140" y="274.51" class="main">metrics.py</text><text x="140" y="297.51" class="sub">spread / distance /</text><text x="140" y="320.51" class="sub">trustworthiness</text></g>
+    <g class="green"><rect class="node" x="29" y="386.01" width="180" height="76" rx="14"/><circle class="well" cx="60" cy="424.01" r="20"/><use xlink:href="#i-bars" transform="translate(46.8,410.81) scale(.55)"/><text x="140" y="418.51" class="main">metric table</text><text x="140" y="441.51" class="sub">stdout</text></g>
+    <g class="green"><rect class="node" x="265.5" y="257.51" width="289" height="68" rx="14"/><circle class="well" cx="296.5" cy="291.51" r="20"/><use xlink:href="#i-grid" transform="translate(283.3,278.31) scale(.55)"/><text x="431" y="297.51" class="main">tsne_perplexity_grid.png</text></g>
+  </g>
+</svg>
