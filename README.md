@@ -1,8 +1,8 @@
-# tsne-perplexity-pitfalls
+# How perplexity changes a t-SNE plot
 
-t-SNE plots are easy to over-read. This demo generates a 10-D dataset with
-**known** cluster structure, projects it with t-SNE at five perplexity values,
-and then *measures* — not just eyeballs — what each projection distorts.
+Project a ten-dimensional dataset with known clusters at five t-SNE
+perplexity values. Compare the plots with measurements of what each
+projection preserves or distorts.
 
 ## Why
 
@@ -26,7 +26,7 @@ A `trustworthiness` score is reported for each projection to show that a plot
 can preserve local neighborhoods well while still misleading you about global
 structure. Practical starting range for perplexity: 5–50.
 
-## CODE MAP
+## Code map
 
 | File | Responsibility |
 | --- | --- |
@@ -36,13 +36,7 @@ structure. Practical starting range for perplexity: 5–50.
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    D[dataset.py<br/>10-D ground truth] --> T[TSNE sweep<br/>perplexity 2..100]
-    T --> M[metrics.py<br/>spread / distance / trustworthiness]
-    M --> O[metric table<br/>stdout]
-    T --> P[tsne_perplexity_grid.png]
-```
+![How perplexity changes a t-SNE plot · Architecture and data flow](docs/architecture.svg)
 
 ## Run it
 
